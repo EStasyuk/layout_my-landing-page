@@ -4,7 +4,7 @@ A simple responsive landing page built from a Figma design.
 The goal of the project is to practice layout building, styling with Sass, and deploying a static website.
 
 ## Live Preview
-[Demo Link](https://github.com/EStasyuk/layout_my-landing-page/)  
+[Demo Link](https://estasyuk.github.io/layout_my-landing-page/)  
 
 ## Design Reference
 - [B&O](https://www.figma.com/file/DtkQmQ797hk0nI4KfMi2Uq/BOSE-New-Version?type=design&node-id=6817-212&t=ZTV6Gl8NzaWkJ4FK-0)
