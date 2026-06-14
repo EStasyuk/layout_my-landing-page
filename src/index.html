@@ -235,23 +235,20 @@
       <h2 class="main__title main__section-contact">Contact us</h2>
       <div class="contact-us__block">
         <div class="contact-us__info-input">
-          <form class="contact-us__form" onsubmit="this.reset(); return false;">
+          <form class="contact-us__form" autocomplete="off" onsubmit="this.reset(); return false;">
             <div class="contact-us__userinfo">
               <input class="contact-us__name" placeholder="Name"
               type="text"
               name="Name"
-              autocomplete="off"
               required/>
               <input class="contact-us__email" placeholder="Email"
               type="email"
               name="Email"
-              autocomplete="off"
               required/>
             </div>
             <div class="contact-us__message">
               <textarea placeholder="Message" name="message"
               type="text"
-              autocomplete="off" 
               required></textarea>
             </div>
             <div class="contact-us__send">
